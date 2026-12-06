@@ -1,0 +1,5 @@
+# dsh-own-time bundle layer: applied automatically when the package is installed
+# into a DSH profile (package.json declares dsh.bundle.patch).
+- insert:
+    - id: pulse
+      name: 'dsh-own-time'

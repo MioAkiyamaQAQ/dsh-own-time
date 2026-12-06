@@ -1,0 +1,22 @@
+# 运行产物——真跑起来会往里写会话 id、时间、真实路径，绝不能进仓库
+life/
+pulse-log.jsonl
+pulse-state.json
+pulse.lock
+*.log
+*.jsonl
+
+# 本地配置
+*.local.*
+.env
+.env.*
+
+# 依赖
+node_modules/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

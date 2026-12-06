@@ -1,0 +1,30 @@
+{
+  "name": "dsh-own-time",
+  "version": "0.1.0",
+  "description": "它自己的时间：不按闹钟找话题，只在有话可说的时候开口",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "heartbeat",
+    "pulse"
+  ],
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.0.1-rc.1"
+  },
+  "license": "MIT"
+}
